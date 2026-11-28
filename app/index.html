@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Juniper Ledger: the Alvarez family's household budget for November 2026, with spending, goals and money tools.">
+<title>Juniper Ledger</title>
+<link rel="stylesheet" href="style.css">
+<link rel="modulepreload" href="data.js">
+<link rel="modulepreload" href="charts.js">
+<link rel="modulepreload" href="views.js">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<div class="shell">
+  <aside class="side">
+    <a class="brand" href="#/">
+      <svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true">
+        <rect width="40" height="40" rx="10" fill="#2f6f5e"/>
+        <path d="M20 8v25M20 14l-6-4M20 14l6-4M20 20l-7-4M20 20l7-4M20 26l-6-3M20 26l6-3" stroke="#e7f2ea" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+        <circle cx="13" cy="11" r="2.2" fill="#9cc7e8"/><circle cx="28" cy="16" r="2.2" fill="#9cc7e8"/><circle cx="12" cy="23" r="2.2" fill="#9cc7e8"/>
+      </svg>
+      <span><b>Juniper Ledger</b><small>Alvarez household</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/">Dashboard</a>
+      <a href="#/budget">Budget</a>
+      <a href="#/transactions">Transactions</a>
+      <a href="#/goals">Goals</a>
+      <a href="#/tools">Tools</a>
+      <a href="#/guide">Guide</a>
+    </nav>
+    <p class="side-foot">November 2026<br>Works offline &middot; data stays in this browser</p>
+  </aside>
+  <main id="view" tabindex="-1"><noscript>Juniper Ledger needs JavaScript to draw its pages.</noscript></main>
+</div>
+</body>
+</html>
